@@ -1,6 +1,6 @@
-### Gavin Wozny | Information Technology & Software Development
+### Gavin Wozny | IT & Software Development
 
-Welcome to my GitHub! ⛓️
+Welcome to my GitHub! 
 
 I'm an Information Technology student pursuing a Bachelor of Science in IT with a concentration in Software Development. I also have a background in healthcare, where I've gained hands-on experience with Epic EHR, clinical workflows, and healthcare technology.
 
